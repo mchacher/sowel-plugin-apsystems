@@ -2,7 +2,7 @@
   "id": "apsystems",
   "type": "integration",
   "name": "APsystems",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "APsystems micro-inverters (DS3/YC600/QS1) via the ESP32-ECU MQTT bridge",
   "icon": "Sun",
   "repo": "mchacher/sowel-plugin-apsystems",
@@ -44,5 +44,15 @@
       "defaultValue": "esp32ecu"
     }
   ],
-  "apiVersion": 2
+  "apiVersion": 2,
+  "requires": [
+    {
+      "capability": "mqtt-broker",
+      "settings": {
+        "url": "mqtt_url",
+        "username": "mqtt_username",
+        "password": "mqtt_password"
+      }
+    }
+  ]
 }
